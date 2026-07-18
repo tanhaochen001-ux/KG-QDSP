@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+outputs/
+run_logs/
+results.txt
+*.pt
+*.pth
+*.pdf
+*.png
+.idea/
+.vscode/
+.DS_Store
